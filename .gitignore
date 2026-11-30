@@ -1,0 +1,15 @@
+﻿# Build artifacts
+build/
+build_*/
+dist_*/
+Final-Build/
+*.bin
+*.elf
+*.map
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+
+# Vendor documents (not redistributed)
+*.pdf
