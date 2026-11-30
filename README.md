@@ -28,10 +28,13 @@ The board has **one** onboard CAN channel (U11 TJA1050). Two external **3.3 V** 
 
 ## Hardware
 
-- 慧勤智远 ESP32-P4 CB V3.2 (16 MB QSPI flash, 32 MB PSRAM, ESP32-C6)
-- 2 × SN65HVD230 (or TJA1051T/3) 3.3 V CAN transceivers
+- 慧勤智远 ESP32-P4 CB V3.2 (16 MB QSPI flash, 32 MB PSRAM, ESP32-C6) × 1
+- **3 × SN65HVD230** (or TJA1051T/3) 3.3 V CAN transceivers — 2 required; the 3rd allows an all-external
+  setup (recommended if the onboard TJA1050 RXD is 5 V)
+- 2.54 mm Dupont wires: female-female × 2, male-female × 1 (10 cm)
 - 12 V → 5 V DC-DC, ≥ 2 A, fused (1–2 A)
 - USB-C JTAG cable (native USB, GPIO24/25)
+- **Shopping list / BOM:** [docs/BOM.md](docs/BOM.md) (Taobao reference, 2026-11-30)
 
 ## Pin map
 
@@ -135,4 +138,5 @@ Tesla is a trademark of Tesla, Inc. This project is not affiliated with or endor
 
 上车前务必先量 U11 RXD（GPIO34）高电平，>3.6V 要处理；并确认 C6 已烧 ESP-Hosted slave。
 仅供研究/封闭场地使用，风险自担。
+
 
