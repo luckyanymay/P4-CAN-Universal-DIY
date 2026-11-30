@@ -1,0 +1,10 @@
+# P4-CAN Universal v3.35.3 ? WCS ESP32-P4 CB V3.2
+# SHA256 checksums of release binaries
+
+# English
+ad603826ce6f6ea39758de50915d463cc30d925af9c3bcf99a1c492ff415823c  P4-CAN-Universal-v3.35.3.OTA.REV3.X.bin
+65d9cf65fea7cce079e06ecb772d0c6d262245027b13470bdf6a23c215a0c0f8  P4-CAN-Universal-v3.35.3.FULLFLASH.REV3.X.merged.bin
+
+# Chinese (zh-CN)
+195ae767f224ee2c868b167f0ff9c5603ec107936c571eeb75bab4b7857a0b6f  P4-CAN-Universal-v3.35.3.zh-CN.OTA.REV3.X.bin
+152274467176d2e7aa31884215ade8ada524645cd08dc7ecbb9a5ac33a61d0d1  P4-CAN-Universal-v3.35.3.zh-CN.FULLFLASH.REV3.X.merged.bin

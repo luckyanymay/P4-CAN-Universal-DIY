@@ -91,7 +91,7 @@ esptool.py --chip esp32p4 -p COMx -b 460800 write_flash 0x0 P4-CAN-Universal-v3.
 ```
 
 Prebuilt English and Chinese (zh-CN) OTA/full images are attached to
-[Releases](https://github.com/luckyanymay/P4-CAN-Universal-DIY/releases).
+[Releases](https://github.com/luckyanymay/P4-CAN-Universal-DIY/releases/tag/v3.35.3-wcs.1).
 
 ## Important checks before first power-up
 
@@ -135,3 +135,4 @@ Tesla is a trademark of Tesla, Inc. This project is not affiliated with or endor
 
 上车前务必先量 U11 RXD（GPIO34）高电平，>3.6V 要处理；并确认 C6 已烧 ESP-Hosted slave。
 仅供研究/封闭场地使用，风险自担。
+
