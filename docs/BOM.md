@@ -2,7 +2,7 @@
 
 > 参考购物车截图（2026-11-30，淘宝），价格仅为当时参考价，不含运费；与商家无关联。
 
-![Taobao shopping list](taobao-shopping-list.jpg)
+![Taobao shopping list](https://raw.githubusercontent.com/luckyanymay/P4-CAN-Universal-DIY/main/docs/taobao-shopping-list.jpg)
 
 | 项目 | 数量 | 参考价 | 说明 |
 |---|---:|---:|---|
@@ -31,3 +31,8 @@
 - 外置模块：`VCC → 3.3V`，`GND → GND`，`CTX → P4 TX`，`CRX → P4 RX`，`Rs → GND`，**拆 120 Ω**。
 - 板载 **R3 120 Ω 建议拆**；整车两端已有终端。
 - **12 V 绝不接 CAN 端子**；CANH/CANL 用双绞线。
+
+## 机器可读清单
+
+- [BOM.csv](https://github.com/luckyanymay/P4-CAN-Universal-DIY/blob/main/docs/BOM.csv)
+

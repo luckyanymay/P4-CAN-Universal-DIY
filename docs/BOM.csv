@@ -1,0 +1,6 @@
+﻿category,item,qty,unit_price_cny,subtotal_cny,note
+board,慧勤智远 ESP32-P4 CB V3.2 LVGL 基础套餐,1,99.80,99.80,16MB Flash / 32MB PSRAM / ESP32-C6
+can,SN65HVD230 CAN 总线通讯模块,3,4.20,12.60,3.3V；2 个必需 + 1 个备用/全外置
+wire,杜邦线 2.54mm 母对母 10cm 10色,2,1.37,2.74,P6 排针 ↔ 收发器模块
+wire,杜邦线 2.54mm 公对母 10cm 10色,1,1.54,1.54,调试/测试点
+total,,,116.68,116.68,不含运费；参考价 2026-11-30

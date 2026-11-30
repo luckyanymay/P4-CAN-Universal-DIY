@@ -34,7 +34,17 @@ The board has **one** onboard CAN channel (U11 TJA1050). Two external **3.3 V** 
 - 2.54 mm Dupont wires: female-female × 2, male-female × 1 (10 cm)
 - 12 V → 5 V DC-DC, ≥ 2 A, fused (1–2 A)
 - USB-C JTAG cable (native USB, GPIO24/25)
-- **Shopping list / BOM:** [docs/BOM.md](docs/BOM.md) (Taobao reference, 2026-11-30)
+### BOM (Taobao reference, 2026-11-30)
+
+| Item | Qty | Unit (CNY) | Subtotal |
+|---|---:|---:|---:|
+| 慧勤智远 ESP32-P4 CB V3.2 LVGL basic kit | 1 | 99.80 | 99.80 |
+| SN65HVD230 CAN module | 3 | 4.20 | 12.60 |
+| Dupont 2.54 mm F-F 10 cm (10 colors) | 2 | 1.37 | 2.74 |
+| Dupont 2.54 mm M-F 10 cm (10 colors) | 1 | 1.54 | 1.54 |
+| **Total** | | | **116.68** |
+
+Prices exclude shipping. Full notes: [docs/BOM.md](docs/BOM.md) · [CSV](docs/BOM.csv).
 
 ## Pin map
 
@@ -138,5 +148,6 @@ Tesla is a trademark of Tesla, Inc. This project is not affiliated with or endor
 
 上车前务必先量 U11 RXD（GPIO34）高电平，>3.6V 要处理；并确认 C6 已烧 ESP-Hosted slave。
 仅供研究/封闭场地使用，风险自担。
+
 
 
